@@ -1,6 +1,6 @@
 module github.com/abhinavxd/libredesk
 
-go 1.22.3
+go 1.23.0
 
 require (
 	github.com/casbin/casbin/v2 v2.99.0
@@ -37,7 +37,7 @@ require (
 	github.com/zerodha/simplesessions/v3 v3.0.0
 	golang.org/x/crypto v0.31.0
 	golang.org/x/mod v0.17.0
-	golang.org/x/oauth2 v0.21.0
+	golang.org/x/oauth2 v0.27.0
 )
 
 require (
