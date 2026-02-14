@@ -42,7 +42,7 @@
     "lucide-vue-next": "^0.378.0",
     "mitt": "^3.0.1",
     "pinia": "^2.1.7",
-    "qs": "^6.12.1",
+    "qs": "^6.14.2",
     "radix-vue": "latest",
     "tailwind-merge": "^2.3.0",
     "vee-validate": "^4.13.2",
